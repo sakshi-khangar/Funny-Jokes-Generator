@@ -29,7 +29,7 @@ This project is lightweight, easy to understand, and fun to use.
   - The joke is displayed on the screen
 
 ## Output Video
-An output video is included in the repository to show how the project works in real time.
+- An output video is included in the repository to show how the project works in real time.
 
 ## Purpose of the Project
 - Practice JavaScript basics
